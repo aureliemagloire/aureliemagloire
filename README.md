@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 3rd year Computer Science Major<br>🌱 App development<br>👯 Building accessible, user-centered technology
+🔭 4th year Computer Science Major<br>🌱 App development<br>👯 Building accessible, user-centered technology
 
 
 ## 🌐 Socials:
